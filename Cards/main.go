@@ -23,7 +23,7 @@ func main() {
 
 	fmt.Println(deckBytes)
 
-	fmt.Println("Back to deck\n")
+	fmt.Println("Back to deck")
 	newDeckFromBytes(deckBytes).print()
 
 	fmt.Println("Save deck to file")
@@ -34,6 +34,6 @@ func main() {
 	deck.shuffle()
 	deck.saveToFile(fileName, filePermission)
 
-	fmt.Println("Read from file\n")
+	fmt.Println("Read from file")
 	newDeckFromFile(fileName).print()
 }
